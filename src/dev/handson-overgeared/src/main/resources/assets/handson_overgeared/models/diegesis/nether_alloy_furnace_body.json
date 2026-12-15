@@ -1,0 +1,12 @@
+﻿{
+  "parent": "handson_overgeared:diegesis/blast_furnace_body",
+  "textures": {
+    "particle": "handson_overgeared:block/nether_alloy_furnace_front",
+    "front": "handson_overgeared:block/nether_alloy_furnace_front",
+    "side": "handson_overgeared:block/nether_alloy_furnace_side",
+    "top": "handson_overgeared:block/nether_alloy_furnace_top",
+    "embers": "handson_overgeared:block/nether_alloy_furnace_embers",
+    "lining": "handson_overgeared:block/nether_alloy_furnace_lining",
+    "grate": "handson_overgeared:block/nether_alloy_furnace_grate"
+  }
+}

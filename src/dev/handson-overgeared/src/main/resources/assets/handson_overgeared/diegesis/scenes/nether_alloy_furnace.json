@@ -1,0 +1,78 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Pocky-l/diegesis/main/docs/schema/scene.schema.json",
+  "$comment": "2026-12-14 cursor edit: 下界合金炉——贴图 nether_alloy_furnace_*；3×3 入 + 燃料 + 出",
+  "work_plane": 0,
+  "idle_visible": true,
+  "camera": {
+    "position": [-2.5, 14, -28],
+    "target": [8.5, 7, 3],
+    "fov": 40,
+    "interactive_at": 0.6
+  },
+  "interface": {
+    "hide_player": true,
+    "inventory_panel": false,
+    "sounds": false,
+    "carry_lift": 0.5,
+    "highlight_color": "#26FFFFFF",
+    "hover_outline": false
+  },
+  "inventory_drawer": {
+    "layout": "hotbar",
+    "always_open": true,
+    "carry_size": 3.2
+  },
+  "clear_view": {"particles": false},
+  "carry_planes": [
+    {"from": [-6, 0], "to": [22, 16], "height": 16, "blend": 3}
+  ],
+  "player": {
+    "idle": "sit",
+    "walk": {"gap": 9},
+    "poses": {"sit": {"body": [6, 0, 0], "head": [4, 0, 0], "right_arm": [20, 4, 0], "left_arm": [20, 4, 0], "right_leg": [81, 4.5, 35], "left_leg": [81, 4.5, 35], "offset": [0, -10, 0]}}
+  },
+  "nodes": [
+    {
+      "id": "body",
+      "pos": [8, 0, 8],
+      "pickable": false,
+      "hidden": true,
+      "visual": {"model": "handson_overgeared:diegesis/nether_alloy_furnace_body", "lit_as_block": true}
+    },
+    {
+      "id": "body_on",
+      "pos": [8, 0, 8],
+      "pickable": false,
+      "hidden": true,
+      "visual": {"model": "handson_overgeared:diegesis/nether_alloy_furnace_body_on", "lit_as_block": true}
+    },
+    {
+      "id": "hatch",
+      "pos": [4, 3, 0],
+      "pickable": false,
+      "hidden": true,
+      "visual": {"model": "handson_overgeared:diegesis/nether_alloy_furnace_hatch", "anchor": [0, 0, 8], "lit_as_block": true}
+    },
+    {"id": "i0", "pos": [11.4, 7, 2.2], "slot": {"slot": "inputs[0]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {"id": "i1", "pos": [9.0, 7, 2.2], "slot": {"slot": "inputs[1]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {"id": "i2", "pos": [6.6, 7, 2.2], "slot": {"slot": "inputs[2]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {"id": "i3", "pos": [11.4, 7, 3.8], "slot": {"slot": "inputs[3]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {"id": "i4", "pos": [9.0, 7, 3.8], "slot": {"slot": "inputs[4]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {"id": "i5", "pos": [6.6, 7, 3.8], "slot": {"slot": "inputs[5]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {"id": "i6", "pos": [11.4, 7, 5.4], "slot": {"slot": "inputs[6]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {"id": "i7", "pos": [9.0, 7, 5.4], "slot": {"slot": "inputs[7]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {"id": "i8", "pos": [6.6, 7, 5.4], "slot": {"slot": "inputs[8]", "display": "upright", "size": 2.0, "count_facing": "front"}, "collider": {"from": [-1.1, 0, -1.1], "to": [1.1, 2.8, 1.1]}},
+    {
+      "id": "result",
+      "pos": [4.2, 7, 3.6],
+      "output": {"output": "result", "display": "upright", "size": 2.8, "count_facing": "front"},
+      "collider": {"from": [-1.4, 0, -1.4], "to": [1.4, 3.0, 1.4]}
+    },
+    {
+      "id": "fuel",
+      "pos": [8.5, 3, 1.4],
+      "slot": {"slot": "fuel[0]", "ghost": ["minecraft:coal", "minecraft:charcoal"], "display": "upright", "size": 2.4, "count_facing": "front"},
+      "collider": {"from": [-1.8, 0, -1.2], "to": [1.8, 2.4, 1.4]}
+    }
+  ]
+}

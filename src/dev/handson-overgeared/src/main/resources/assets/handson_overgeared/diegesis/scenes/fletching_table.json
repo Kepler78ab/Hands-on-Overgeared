@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Pocky-l/diegesis/main/docs/schema/scene.schema.json",
+  "$comment": "2026-12-15 cursor edit: 按用户画面图案 __R_/_S_O/Y_P_；+X=画面左，见 docs/standard",
+  "work_plane": 16,
+  "idle_visible": false,
+  "camera": {
+    "position": [8, 36, -14],
+    "target": [8, 16, 8],
+    "fov": 40,
+    "interactive_at": 0.6
+  },
+  "interface": {
+    "hide_player": true,
+    "inventory_panel": false,
+    "sounds": false,
+    "carry_lift": 1.5,
+    "highlight_color": "#26FFFFFF",
+    "hover_outline": false
+  },
+  "inventory_drawer": {
+    "layout": "hotbar",
+    "always_open": true,
+    "carry_size": 2.0
+  },
+  "nodes": [
+    {
+      "id": "tip",
+      "pos": [5.2, 16.02, 10.8],
+      "slot": {
+        "slot": "tip[0]",
+        "ghost": ["minecraft:flint"],
+        "size": 2.6,
+        "item_size": 2.2,
+        "count_facing": "camera",
+        "idle_highlight": 0.55
+      }
+    },
+    {
+      "id": "shaft",
+      "pos": [8.0, 16.02, 8.0],
+      "slot": {
+        "slot": "shaft[0]",
+        "ghost": ["minecraft:stick"],
+        "size": 2.6,
+        "item_size": 2.2,
+        "count_facing": "camera",
+        "idle_highlight": 0.55
+      }
+    },
+    {
+      "id": "feather",
+      "pos": [10.8, 16.02, 5.2],
+      "slot": {
+        "slot": "feather[0]",
+        "ghost": ["minecraft:feather"],
+        "size": 2.6,
+        "item_size": 2.2,
+        "count_facing": "camera",
+        "idle_highlight": 0.55
+      }
+    },
+    {
+      "id": "potion",
+      "pos": [5.2, 16.02, 5.2],
+      "slot": {
+        "slot": "potion[0]",
+        "ghost": ["minecraft:potion"],
+        "size": 2.6,
+        "item_size": 2.2,
+        "count_facing": "camera",
+        "idle_highlight": 0.55
+      }
+    },
+    {
+      "id": "result",
+      "pos": [1.5, 16.4, 8.0],
+      "output": {
+        "output": "result",
+        "size": 2.8,
+        "count_facing": "camera"
+      }
+    }
+  ]
+}

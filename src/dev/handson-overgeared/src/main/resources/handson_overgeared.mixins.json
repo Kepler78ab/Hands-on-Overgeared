@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.handsonovergeared.handsonovergeared.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "client.FabricClientNetworkingMixin",
+    "client.MenuSessionCreateMixin",
+    "client.DiegesisMayOpenMixin",
+    "client.AnvilBerSuppressMixin",
+    "client.SmithingAnvilBerMixin",
+    "client.OgMenusAnvilMixin",
+    "client.FletchingPreClaimMixin",
+    "client.FletchingOpenScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

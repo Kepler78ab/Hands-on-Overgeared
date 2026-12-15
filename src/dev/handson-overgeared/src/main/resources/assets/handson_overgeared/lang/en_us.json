@@ -1,0 +1,17 @@
+{
+  "message.handson_overgeared.drafting_tool": "Blueprint type: %s",
+  "message.handson_overgeared.drafting_confirm": "Scroll to pick · output shows result · take to finish",
+  "message.handson_overgeared.drafting_take_first": "Output blueprint differs — take it first",
+  "message.handson_overgeared.need_empty_blueprint": "Place an empty blueprint first",
+  "message.handson_overgeared.need_hammer": "Put a smithing hammer in the hammer slot",
+  "message.handson_overgeared.need_materials": "Put materials on the crafting grid first",
+  "message.handson_overgeared.wait_menu": "Connecting to forge station — wait before striking",
+  "message.handson_overgeared.press_space_strike": "Press Space or click a strike pad to forge",
+  "message.handson_overgeared.strike_armed": "Strike armed — press Space or click pads to keep forging",
+  "message.handson_overgeared.striking_locked": "Grid locked while striking",
+  "message.handson_overgeared.take_result_first": "Result differs or cannot stack — take it first",
+  "message.handson_overgeared.result_full": "Result slot is full — take some out",
+  "message.handson_overgeared.hits_left": "Hits left %s / %s",
+  "key.handson_overgeared.forge_strike": "Forge strike",
+  "key.categories.handson_overgeared": "Hands-On Overgeared"
+}

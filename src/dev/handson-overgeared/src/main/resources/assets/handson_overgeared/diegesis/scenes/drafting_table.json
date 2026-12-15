@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Pocky-l/diegesis/main/docs/schema/scene.schema.json",
+  "$comment": "2026-12-14 cursor edit: yaw180；台面入出；画面左入右出；book_open 选 ToolType",
+  "work_plane": 16,
+  "idle_visible": false,
+  "camera": {
+    "position": [8, 32, -16],
+    "target": [8, 16, 8],
+    "fov": 40,
+    "interactive_at": 0.6
+  },
+  "interface": {
+    "hide_player": true,
+    "inventory_panel": false,
+    "sounds": false,
+    "carry_lift": 1.2,
+    "highlight_color": "#26FFFFFF",
+    "hover_outline": false
+  },
+  "inventory_drawer": {
+    "layout": "hotbar",
+    "always_open": true,
+    "carry_size": 2.6
+  },
+  "nodes": [
+    {
+      "id": "input",
+      "pos": [11.5, 16.02, 8],
+      "slot": {
+        "slot": "input[0]",
+        "ghost": ["overgeared:empty_blueprint"],
+        "display": "flat",
+        "size": 5.2,
+        "item_size": 4.6,
+        "count_facing": "camera",
+        "idle_highlight": 0.55
+      }
+    },
+    {
+      "id": "result",
+      "pos": [4.5, 16.02, 8],
+      "output": {
+        "output": "result",
+        "display": "flat",
+        "size": 5.2,
+        "count_facing": "camera"
+      }
+    },
+    {
+      "id": "book_open",
+      "pos": [8, 17.5, 13],
+      "rotation": [-20, 0, 0],
+      "collider": {
+        "from": [-3.5, -0.5, -1.2],
+        "to": [3.5, 2.0, 1.2]
+      }
+    }
+  ]
+}

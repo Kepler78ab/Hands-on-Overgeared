@@ -1,0 +1,12 @@
+{
+  "parent": "handson_overgeared:diegesis/blast_furnace_body",
+  "textures": {
+    "particle": "handson_overgeared:block/casting_furnace_front",
+    "front": "handson_overgeared:block/casting_furnace_front",
+    "side": "handson_overgeared:block/casting_furnace_side",
+    "top": "handson_overgeared:block/casting_furnace_top",
+    "embers": "handson_overgeared:block/casting_furnace_embers",
+    "lining": "handson_overgeared:block/casting_furnace_lining",
+    "grate": "handson_overgeared:block/casting_furnace_grate"
+  }
+}

@@ -1,0 +1,66 @@
+plugins {
+    // 2026-12-14 cursor edit: MC 26.x 无混淆须用 net.fabricmc.fabric-loom
+    id 'net.fabricmc.fabric-loom' version "${fabric_loom_version}"
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
+
+// 2026-12-14 cursor edit: Diegesis API 桩仅编译期可见，不进 jar / 不进 runtime
+sourceSets {
+    diegesisStubs
+}
+
+dependencies {
+    // 2026-12-14 cursor edit: 26.x 无 mappings；Diegesis 用 stubs 编译
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+}
+
+afterEvaluate {
+    sourceSets.diegesisStubs.compileClasspath = sourceSets.main.compileClasspath
+    tasks.named('compileDiegesisStubsJava', JavaCompile).configure {
+        options.release = 25
+        options.encoding = 'UTF-8'
+    }
+    tasks.named('compileJava', JavaCompile).configure {
+        dependsOn tasks.named('compileDiegesisStubsJava')
+        classpath += sourceSets.diegesisStubs.output
+    }
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 25
+    it.options.encoding = 'UTF-8'
+}
+
+java {
+    withSourcesJar()
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+
+loom {
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}

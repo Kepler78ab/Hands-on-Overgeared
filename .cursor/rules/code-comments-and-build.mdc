@@ -1,0 +1,43 @@
+---
+description: 代码注释格式与办公环境编译验证政策（不启游戏）
+alwaysApply: true
+---
+
+# 代码注释与编译验证
+
+## 注释格式
+
+新增或修改的关键逻辑必须带 Cursor 编辑注释：
+
+```java
+// 2026-12-14 cursor edit: 旁路 OG 砂轮世界交互，改为开 GrindstoneMenu
+```
+
+块注释：
+
+```java
+/*
+ * 2026-12-14 cursor edit: Diegesis MENU 挂 smithing_anvil_menu
+ */
+```
+
+规则：
+
+- 日期用 `YYYY-MM-DD`
+- 固定短语 `cursor edit:`（小写）
+- 说明写清「为什么 / 改了什么」，禁止无意义注释
+- 不改 `src/origin/**` 上游镜像
+
+## 包与工程
+
+- 实现只写在 `src/dev/**`
+- 模组 G：`com.handsonovergeared.flintgrindstone`
+- 模组 H：`com.handsonovergeared.handsonovergeared`
+- 落地方案以 `docs/0.1/final_analysis/方案_01_最终实现方案.md` 为准
+
+## 验证政策（办公环境）
+
+- **只要求编译通过**：`gradlew compileJava` 或 `gradlew build`（可加 `-x` 排除 run 类任务）
+- **禁止**将下列作为完成标准或主动执行：`runClient`、`runServer`、启动 Minecraft、任何需图形界面的验证
+- 图形与实机测试由开发者在自有环境完成；Agent 不得要求「打开游戏看一眼」
+- 需要依赖解析时优先本地/ Maven；不要为了跑客户端去装完整游戏运行时

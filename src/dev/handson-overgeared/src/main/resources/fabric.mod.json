@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "handson_overgeared",
+  "version": "${version}",
+  "name": "Hands-On Overgeared",
+  "description": "Client UI: Diegesis immersion for Overgeared stations (place-only anvil, furnaces, drafting).",
+  "authors": ["HandsOnOvergeared"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.handsonovergeared.handsonovergeared.client.HandsOnOvergearedClient"
+    ]
+  },
+  "mixins": [
+    "handson_overgeared.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "diegesis": "*",
+    "overgeared": "*"
+  }
+}

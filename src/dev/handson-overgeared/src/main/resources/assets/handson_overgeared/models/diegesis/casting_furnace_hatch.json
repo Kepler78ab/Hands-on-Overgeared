@@ -1,0 +1,7 @@
+{
+  "parent": "handson_overgeared:diegesis/blast_furnace_hatch",
+  "textures": {
+    "particle": "handson_overgeared:block/casting_furnace_hatch",
+    "hatch": "handson_overgeared:block/casting_furnace_hatch"
+  }
+}

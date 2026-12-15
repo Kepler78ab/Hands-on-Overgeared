@@ -1,0 +1,17 @@
+{
+  "message.handson_overgeared.drafting_tool": "蓝图类型：%s",
+  "message.handson_overgeared.drafting_confirm": "滚轮切换类型 · 输出即产物 · 取出完成合成",
+  "message.handson_overgeared.drafting_take_first": "输出格蓝图类型不同，请先取走",
+  "message.handson_overgeared.need_empty_blueprint": "请先放入空蓝图",
+  "message.handson_overgeared.need_hammer": "请先把锻造锤放入锤槽",
+  "message.handson_overgeared.need_materials": "请先在合成格放入材料",
+  "message.handson_overgeared.wait_menu": "正在接入锻造站，请稍候再敲",
+  "message.handson_overgeared.press_space_strike": "按空格或点敲打垫进入敲打",
+  "message.handson_overgeared.strike_armed": "已进入敲击：再按空格或点空垫继续捶打",
+  "message.handson_overgeared.striking_locked": "敲击中不能改合成格",
+  "message.handson_overgeared.take_result_first": "产物不同或无法叠放，请先取走",
+  "message.handson_overgeared.result_full": "产物格已满，请先取走",
+  "message.handson_overgeared.hits_left": "剩余敲击 %s / %s",
+  "key.handson_overgeared.forge_strike": "锻造敲击",
+  "key.categories.handson_overgeared": "Hands-On Overgeared"
+}

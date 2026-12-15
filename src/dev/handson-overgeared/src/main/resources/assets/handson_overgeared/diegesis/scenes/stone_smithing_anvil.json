@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Pocky-l/diegesis/main/docs/schema/scene.schema.json",
+  "$comment": "2026-12-14 cursor edit: 石砧=铁布局去蓝图；产物↔锤对调；放置物缩小",
+  "work_plane": 16,
+  "idle_visible": false,
+  "camera": {
+    "position": [8, 39, -15],
+    "target": [8, 17, 8],
+    "fov": 40,
+    "interactive_at": 0.6
+  },
+  "interface": {
+    "hide_player": true,
+    "inventory_panel": false,
+    "sounds": false,
+    "carry_lift": 1.5,
+    "highlight_color": "#26FFFFFF",
+    "hover_outline": false
+  },
+  "inventory_drawer": {
+    "layout": "hotbar",
+    "always_open": true,
+    "carry_size": 2.0
+  },
+  "nodes": [
+    {"id": "g0", "pos": [10.8, 16.02, 10.8], "slot": {"slot": "grid[0]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "g1", "pos": [8.0, 16.02, 10.8], "slot": {"slot": "grid[1]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "g2", "pos": [5.2, 16.02, 10.8], "slot": {"slot": "grid[2]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "g3", "pos": [10.8, 16.02, 8.0], "slot": {"slot": "grid[3]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "g4", "pos": [8.0, 16.02, 8.0], "slot": {"slot": "grid[4]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "g5", "pos": [5.2, 16.02, 8.0], "slot": {"slot": "grid[5]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "g6", "pos": [10.8, 16.02, 5.2], "slot": {"slot": "grid[6]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "g7", "pos": [8.0, 16.02, 5.2], "slot": {"slot": "grid[7]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "g8", "pos": [5.2, 16.02, 5.2], "slot": {"slot": "grid[8]", "size": 2.4, "item_size": 2.0, "count_facing": "camera", "idle_highlight": 0.5}},
+    {"id": "result", "pos": [14.8, 16.4, 8.0], "output": {"output": "result", "size": 2.8, "count_facing": "camera"}},
+    {"id": "hammer_slot", "pos": [1.8, 19.8, 7.0], "slot": {"slot": "hammer_slot[0]", "ghost": ["overgeared:smithing_hammer"], "size": 2.8, "item_size": 2.4, "count_facing": "camera", "idle_highlight": 0.55}}
+  ]
+}
