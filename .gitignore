@@ -1,0 +1,66 @@
+# 其它项目（勿纳入本仓库）
+/pixel_drawer/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*~
+
+# Eclipse
+.bin/
+.settings/
+.classpath
+.project
+.metadata/
+*.launch
+
+# Gradle / Loom
+.gradle/
+**/build/
+!docs/**/build/
+**/runs/
+**/run/
+**/run-data/
+**/out/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# 本仓库交付物：本地打包产物，不进 git（需要时再从 build 拷）
+/dist/
+/dist.zip
+
+# Minecraft / Loom 本地运行与生成
+**/minecraftoriginalasset/
+**/common/src/generated/
+**/neoforge/src/generated/
+**/fabric/src/generated/
+
+# 环境与密钥
+.env
+.env.*
+*.local
+credentials.json
+**/local.properties
+
+# 杂项缓存
+__pycache__/
+*.pyc
+.venv/
+node_modules/
